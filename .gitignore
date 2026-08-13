@@ -1,0 +1,18 @@
+# Maven
+target/
+
+# Banco de dados H2 (gerado em tempo de execução)
+data/
+*.mv.db
+*.trace.db
+
+# IntelliJ / Eclipse
+.idea/
+*.iml
+.settings/
+.classpath
+.project
+bin/
+
+# SO
+.DS_Store
